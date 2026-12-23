@@ -481,48 +481,6 @@
             label = "~";
         };
 
-        lang_change_1: lang_change_1 {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings =
-                <&macro_press>,
-                <&kp LEFT_ALT>,
-                <&macro_tap>,
-                <&kp LSHFT>,
-                <&macro_release>,
-                <&kp LALT>;
-
-            label = "LANG_CHANGE_1";
-        };
-
-        lang_change_2: lang_change_2 {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings =
-                <&macro_press>,
-                <&kp LEFT_ALT>,
-                <&macro_tap>,
-                <&kp LSHFT &kp LSHFT>,
-                <&macro_release>,
-                <&kp LALT>;
-
-            label = "LANG_CHANGE_2";
-        };
-
-        lang_change_3: lang_change_3 {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings =
-                <&macro_press>,
-                <&kp LEFT_ALT>,
-                <&macro_tap>,
-                <&kp LSHFT &kp LSHFT &kp LSHFT>,
-                <&macro_release>,
-                <&kp LALT>;
-
-            label = "LANG_CHANGE_3";
-        };
-
         mod_layer: mod_layer {
             compatible = "zmk,behavior-macro-one-param";
             wait-ms = <0>;
@@ -911,16 +869,16 @@
 &none         &kp Q          &kp W             &kp E          &kp R              &kp T                               &kp Y    &kp U         &kp I          &kp O              &kp P          &none
 &kp GRAVE     &os_hml_4_def  &hmll LEFT_ALT S  &os_hml_2_def  &hml LEFT_SHIFT F  &kp G                               &kp H    &hmr RSHFT J  &os_hmr_2_def  &hmlr RIGHT_ALT L  &os_hmr_4_def  &none
 &none         &kp Z          &kp X             &kp C          &kp V              &kp B                               &kp N    &kp M         &none          &none              &none          &none
-&to L_UA_DEF  &to L_RU_DEF   &to L_DE_DEF      &none          &mo L_MOUSE        &my_spc    &mo L_LEFT  &mo L_RIGHT  &my_spc                                                  &lang_change_1 &none
+&to L_UA_DEF  &to L_RU_DEF   &to L_DE_DEF      &none          &mo L_MOUSE        &my_spc    &mo L_LEFT  &mo L_RIGHT  &my_spc                                                  &none          &none
             >;
         };
 
         de_default_layer {
             bindings = <
-&none         &kp Q         &none             &kp O         &kp U              &kp Y                               &kp V    &kp D         &kp C         &kp L              &kp F           &agrtap N5
-&kp GRAVE     &os_hml_4_de  &hmll LEFT_ALT A  &os_hml_2_de  &hml LEFT_SHIFT I  &none                               &kp G    &hmr RSHFT T  &os_hmr_2_de  &hmlr RIGHT_ALT N  &os_hmr_4_de    &kp J
-&none         &kp K         &agrtap N6        &agrtap N7    &agrtap N8         &kp X                               &kp B    &kp P         &kp M         &kp W              &kp Z           &none
-&to L_UA_DEF  &to L_RU_DEF  &none             &to L_DEF     &mo L_MOUSE        &my_spc    &mo L_LEFT  &mo L_RIGHT  &my_spc                                                 &lang_change_1  &none
+&none         &kp Q         &none             &kp O         &kp U              &kp Y                               &kp V    &kp D         &kp C         &kp L              &kp F         &agrtap N5
+&kp GRAVE     &os_hml_4_de  &hmll LEFT_ALT A  &os_hml_2_de  &hml LEFT_SHIFT I  &none                               &kp G    &hmr RSHFT T  &os_hmr_2_de  &hmlr RIGHT_ALT N  &os_hmr_4_de  &kp J
+&none         &kp K         &agrtap N6        &agrtap N7    &agrtap N8         &kp X                               &kp B    &kp P         &kp M         &kp W              &kp Z         &none
+&to L_UA_DEF  &to L_RU_DEF  &none             &to L_DEF     &mo L_MOUSE        &my_spc    &mo L_LEFT  &mo L_RIGHT  &my_spc                                                 &none         &none
             >;
         };
 
@@ -929,7 +887,7 @@
 &none          &agrtap Q           &agrtap W          &agrtap E       &agrtap R      &agrtap T                           &agrtap Y  &agrtap U      &agrtap I       &agrtap O      &agrtap P                    &agrtap LEFT_BRACKET
 &agrtap GRAVE  &hmlal LEFT_META A  &hmlal LEFT_ALT S  &hmlal LCTRL D  &hmal LSHFT F  &agrtap G                           &agrtap H  &hmar RSHFT J  &hmlar RCTRL K  &hmlar RALT L  &hmlar RIGHT_META SEMICOLON  &agrtap SINGLE_QUOTE
 &none          &agrtap Z           &agrtap X          &agrtap C       &agrtap V      &agrtap B                           &agrtap N  &agrtap M      &agrtap COMMA   &agrtap DOT    &none                        &agrtap RIGHT_BRACKET
-&to L_UA_DEF   &none               &to L_DE_DEF       &to L_DEF       &mo L_MOUSE    &my_spc    &mo L_LEFT  &mo L_RIGHT  &my_spc                                                  &lang_change_1               &none
+&to L_UA_DEF   &none               &to L_DE_DEF       &to L_DEF       &mo L_MOUSE    &my_spc    &mo L_LEFT  &mo L_RIGHT  &my_spc                                                  &none                        &none
             >;
         };
 
@@ -938,7 +896,7 @@
 &none       &agrtap Q           &agrtap W           &agrtap E       &agrtap R      &agrtap T                           &agrtap Y  &agrtap U      &agrtap I       &agrtap O      &agrtap P                    &agrtap LEFT_BRACKET
 &agrtap N9  &hmlal LEFT_META A  &hmlal LEFT_ALT N2  &hmlal LCTRL D  &hmal LSHFT F  &agrtap G                           &agrtap H  &hmar RSHFT J  &hmlar RCTRL K  &hmlar RALT L  &hmlar RIGHT_META SEMICOLON  &agrtap N3
 &none       &agrtap Z           &agrtap X           &agrtap C       &agrtap V      &agrtap B                           &agrtap N  &agrtap M      &agrtap COMMA   &agrtap DOT    &none                        &agrtap N4
-&none       &to L_RU_DEF        &to L_DE_DEF        &to L_DEF       &mo L_MOUSE    &my_spc    &mo L_LEFT  &mo L_RIGHT  &my_spc                                                  &lang_change_1               &none
+&none       &to L_RU_DEF        &to L_DE_DEF        &to L_DEF       &mo L_MOUSE    &my_spc    &mo L_LEFT  &mo L_RIGHT  &my_spc                                                  &none                        &none
             >;
         };
 
@@ -956,7 +914,7 @@
 &none      &kp Q             &kp W            &kp E                &kp R              &kp T                             &kp Y    &kp U         &kp I         &kp O             &kp P                 &kp LEFT_BRACKET
 &kp GRAVE  &hml LEFT_META A  &hml LEFT_ALT S  &hml LEFT_CONTROL D  &hml LEFT_SHIFT F  &kp G                             &kp H    &hmr RSHFT J  &hmr RCTRL K  &hmr RIGHT_ALT L  &hmr RIGHT_META SEMI  &kp SINGLE_QUOTE
 &none      &kp Z             &kp X            &kp C                &kp V              &kp B                             &kp N    &kp M         &kp COMMA     &kp DOT           &kp SLASH             &kp RIGHT_BRACKET
-&none      &none             &none            &none                &mo L_MOUSE        &my_spc  &mo L_LEFT  &mo L_RIGHT  &my_spc                                                &lang_change_1        &none
+&none      &none             &none            &none                &mo L_MOUSE        &my_spc  &mo L_LEFT  &mo L_RIGHT  &my_spc                                                &none                 &none
             >;
         };
 
