@@ -791,6 +791,13 @@
             lin-bindings = <&kp LC(RIGHT)>;
         };
 
+        tog_off: toggle_layer_off {
+            compatible = "zmk,behavior-toggle-layer";
+            #binding-cells = <1>;
+            display-name = "Toggle Layer Off";
+            toggle-mode = "off";
+        };
+
         // OS Default qwerty
 
         os_hml_4_def: os_hml_4_def {
