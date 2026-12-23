@@ -940,7 +940,7 @@
 
         default_layer {
             bindings = <
-&none         &kp Q         &none             &kp O         &kp U              &kp Y                               &kp V    &kp D         &kp C         &kp L              &kp F         &agrtap N5
+&kp ESCAPE    &kp Q         &none             &kp O         &kp U              &kp Y                               &kp V    &kp D         &kp C         &kp L              &kp F         &agrtap N5
 &kp GRAVE     &os_hml_4_de  &hmll LEFT_ALT A  &os_hml_2_de  &hml LEFT_SHIFT I  &none                               &kp G    &hmr RSHFT T  &os_hmr_2_de  &hmlr RIGHT_ALT N  &os_hmr_4_de  &kp J
 &none         &kp K         &agrtap N6        &agrtap N7    &agrtap N8         &kp X                               &kp B    &kp P         &kp M         &kp W              &kp Z         &none
 &none         &to L_UA_DEF  &to L_RU_DEF      &none         &mo L_MOUSE        &my_spc    &mo L_LEFT  &mo L_RIGHT  &my_spc                                                 &none         &none
@@ -949,7 +949,7 @@
 
         ru_default_layer {
             bindings = <
-&none          &agrtap Q           &agrtap W          &agrtap E       &agrtap R      &agrtap T                           &agrtap Y  &agrtap U      &agrtap I       &agrtap O      &agrtap P     &agrtap LEFT_BRACKET
+&kp ESCAPE     &agrtap Q           &agrtap W          &agrtap E       &agrtap R      &agrtap T                           &agrtap Y  &agrtap U      &agrtap I       &agrtap O      &agrtap P     &agrtap LEFT_BRACKET
 &agrtap GRAVE  &os_hml_4_ru        &hmlal LEFT_ALT S  &os_hml_2_ru    &hmal LSHFT F  &agrtap G                           &agrtap H  &hmar RSHFT J  &os_hmr_2_ru    &hmlar RALT L  &os_hmr_4_ru  &agrtap SINGLE_QUOTE
 &none          &agrtap Z           &agrtap X          &agrtap C       &agrtap V      &agrtap B                           &agrtap N  &agrtap M      &agrtap COMMA   &agrtap DOT    &none         &agrtap RIGHT_BRACKET
 &none          &to L_UA_DEF        &none              &to L_DEF       &mo L_MOUSE    &my_spc    &mo L_LEFT  &mo L_RIGHT  &my_spc                                                  &none         &none
@@ -958,7 +958,7 @@
 
         ua_default_layer {
             bindings = <
-&none       &agrtap Q           &agrtap W           &agrtap E       &agrtap R      &agrtap T                           &agrtap Y  &agrtap U      &agrtap I       &agrtap O      &agrtap P     &agrtap LEFT_BRACKET
+&kp ESCAPE  &agrtap Q           &agrtap W           &agrtap E       &agrtap R      &agrtap T                           &agrtap Y  &agrtap U      &agrtap I       &agrtap O      &agrtap P     &agrtap LEFT_BRACKET
 &agrtap N9  &os_hml_4_ru        &hmlal LEFT_ALT N2  &os_hml_2_ru    &hmal LSHFT F  &agrtap G                           &agrtap H  &hmar RSHFT J  &os_hmr_2_ru    &hmlar RALT L  &os_hmr_4_ru  &agrtap N3
 &none       &agrtap Z           &agrtap X           &agrtap C       &agrtap V      &agrtap B                           &agrtap N  &agrtap M      &agrtap COMMA   &agrtap DOT    &none         &agrtap N4
 &none       &none               &to L_RU_DEF        &to L_DEF       &mo L_MOUSE    &my_spc    &mo L_LEFT  &mo L_RIGHT  &my_spc                                                  &none         &none
@@ -985,10 +985,10 @@
 
         left_layer {
             bindings = <
-&trans      &kp BACKSPACE  &os_prt_scr_all  &os_prt_scr_snip  &trans          &untab                     &kp CAPSLOCK  &os_home       &kp PAGE_DOWN  &kp PAGE_UP  &os_end    &trans
-&kp ESCAPE  &kp LMETA      &kp LEFT_ALT     &kp LCTRL         &kp LEFT_SHIFT  &kp TAB                    &os_word_left &kp LEFT       &kp DOWN       &kp UP       &kp RIGHT  &os_word_right
-&trans      &undo          &save            &copy             &paste          &kp ENTER                  &kp ENTER     &kp BACKSPACE  &kp DELETE     &trans       &trans     &trans
-&trans      &bootloader    &to L_BLUETOOTH  &to L_ANKI_DEF    &trans          &trans     &trans  &trans  &trans                                                   &trans     &trans
+&trans  &kp BACKSPACE  &os_prt_scr_all  &os_prt_scr_snip  &trans          &untab                     &kp CAPSLOCK  &os_home       &kp PAGE_DOWN  &kp PAGE_UP  &os_end    &trans
+&trans  &kp LMETA      &kp LEFT_ALT     &kp LCTRL         &kp LEFT_SHIFT  &kp TAB                    &os_word_left &kp LEFT       &kp DOWN       &kp UP       &kp RIGHT  &os_word_right
+&trans  &undo          &save            &copy             &paste          &kp ENTER                  &kp ENTER     &kp BACKSPACE  &kp DELETE     &trans       &trans     &trans
+&trans  &bootloader    &to L_BLUETOOTH  &to L_ANKI_DEF    &trans          &trans     &trans  &trans  &trans                                                   &trans     &trans
             >;
         };
 
