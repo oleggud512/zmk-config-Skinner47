@@ -871,33 +871,33 @@
         os_hml_4_ru: os_hml_4_ru {
             compatible = "zmk,behavior-os-switch";
             #binding-cells = <0>;
-            mac-bindings = <&hmll LEFT_CONTROL A>;
-            win-bindings = <&hmll LEFT_META A>;
-            lin-bindings = <&hmll LEFT_META A>;
+            mac-bindings = <&hmlal LEFT_CONTROL A>;
+            win-bindings = <&hmlal LEFT_META A>;
+            lin-bindings = <&hmlal LEFT_META A>;
         };
 
         os_hml_2_ru: os_hml_2_ru {
             compatible = "zmk,behavior-os-switch";
             #binding-cells = <0>;
-            mac-bindings = <&hmll LEFT_META D>;
-            win-bindings = <&hmll LEFT_CONTROL D>;
-            lin-bindings = <&hmll LEFT_CONTROL D>;
+            mac-bindings = <&hmlal LEFT_META D>;
+            win-bindings = <&hmlal LEFT_CONTROL D>;
+            lin-bindings = <&hmlal LEFT_CONTROL D>;
         };
 
         os_hmr_2_ru: os_hmr_2_ru {
             compatible = "zmk,behavior-os-switch";
             #binding-cells = <0>;
-            mac-bindings = <&hmlr RIGHT_META K>;
-            win-bindings = <&hmlr RCTRL K>;
-            lin-bindings = <&hmlr RCTRL K>;
+            mac-bindings = <&hmlar RIGHT_META K>;
+            win-bindings = <&hmlar RCTRL K>;
+            lin-bindings = <&hmlar RCTRL K>;
         };
 
         os_hmr_4_ru: os_hmr_4_ru {
             compatible = "zmk,behavior-os-switch";
             #binding-cells = <0>;
-            mac-bindings = <&hmlr RCTRL SEMICOLON>;
-            win-bindings = <&hmlr RIGHT_META SEMICOLON>;
-            lin-bindings = <&hmlr RIGHT_META SEMICOLON>;
+            mac-bindings = <&hmlar RCTRL SEMICOLON>;
+            win-bindings = <&hmlar RIGHT_META SEMICOLON>;
+            lin-bindings = <&hmlar RIGHT_META SEMICOLON>;
         };
 
         // OS Mod Default
@@ -905,33 +905,33 @@
         os_hml_4_mod_def: os_hml_4_mod_def {
             compatible = "zmk,behavior-os-switch";
             #binding-cells = <0>;
-            mac-bindings = <&hmlal LEFT_CONTROL H>;
-            win-bindings = <&hmlal LEFT_META H>;
-            lin-bindings = <&hmlal LEFT_META H>;
+            mac-bindings = <&hml LEFT_CONTROL H>;
+            win-bindings = <&hml LEFT_META H>;
+            lin-bindings = <&hml LEFT_META H>;
         };
 
         os_hml_2_mod_def: os_hml_2_mod_def {
             compatible = "zmk,behavior-os-switch";
             #binding-cells = <0>;
-            mac-bindings = <&hmlal LEFT_META E>;
-            win-bindings = <&hmlal LEFT_CONTROL E>;
-            lin-bindings = <&hmlal LEFT_CONTROL E>;
+            mac-bindings = <&hml LEFT_META E>;
+            win-bindings = <&hml LEFT_CONTROL E>;
+            lin-bindings = <&hml LEFT_CONTROL E>;
         };
 
         os_hmr_2_mod_def: os_hmr_2_mod_def {
             compatible = "zmk,behavior-os-switch";
             #binding-cells = <0>;
-            mac-bindings = <&hmlar RIGHT_META R>;
-            win-bindings = <&hmlar RCTRL R>;
-            lin-bindings = <&hmlar RCTRL R>;
+            mac-bindings = <&hmr RIGHT_META R>;
+            win-bindings = <&hmr RCTRL R>;
+            lin-bindings = <&hmr RCTRL R>;
         };
 
         os_hmr_4_mod_def: os_hmr_4_mod_def {
             compatible = "zmk,behavior-os-switch";
             #binding-cells = <0>;
-            mac-bindings = <&hmlar RCTRL S>;
-            win-bindings = <&hmlar RIGHT_META S>;
-            lin-bindings = <&hmlar RIGHT_META S>;
+            mac-bindings = <&hmr RCTRL S>;
+            win-bindings = <&hmr RIGHT_META S>;
+            lin-bindings = <&hmr RIGHT_META S>;
         };
     };
 
